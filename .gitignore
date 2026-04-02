@@ -1,0 +1,24 @@
+# Secrets
+backend/.env
+
+# Temporary Python Files
+backend/__pycache__/
+*.pyc
+*.pyo
+
+# Local Environments
+backend/venv/
+venv/
+
+# Uploads and User Data
+backend/uploads/
+backend/fir_database.csv
+
+# Node Modules & Frontend Builds
+frontend/node_modules/
+frontend/dist/
+
+# Presentations & Scripts
+*.pptx
+*.html
+*.ps1
